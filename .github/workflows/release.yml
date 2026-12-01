@@ -21,7 +21,7 @@ jobs:
         with:
           packages: platform-tools
       - name: Android SDK
-        run: sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
+        run: sdkmanager "platforms;android-37.1" "build-tools;37.0.0"
       - name: Verify and build release
         run: ./gradlew testDebugUnitTest lintDebug assembleRelease
       - name: Verify release version
