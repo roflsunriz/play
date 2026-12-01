@@ -10,7 +10,11 @@ val releaseKeyPassword = providers.gradleProperty("play.release.keyPassword").or
 
 android {
     namespace = "io.github.playmusic"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "io.github.playmusic"
